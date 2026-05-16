@@ -176,6 +176,7 @@
 
 - 必须读取 `prompts/stage-02-visual-scheme.md`
 - 前置条件：第 1 步状态为 `approved`
+- 本步固定要求使用 [$imagegen](C:\Users\86175\.codex\skills\.system\imagegen\SKILL.md)
 - 当用户说“进入第2步视觉方案”“开始做视觉方案”“生成视觉方案”时，默认就是正式执行本步并生成视觉方案图
 - 不需要用户额外补一句“基于现有输入生成”才算开始执行
 - 条件不满足时：提示第 1 步尚未通过人工审阅

@@ -78,6 +78,8 @@
 - 视觉方案必须服务课堂展示汇报场景
 - 视觉方案必须体现学术化、版式化、可用于后续整套页面展开
 - 视觉方案是单张拼图式风格锚点，不是最终整套 PPT 页面
+- 本阶段视觉方案候选稿必须使用 [$imagegen](C:\Users\86175\.codex\skills\.system\imagegen\SKILL.md) 生成
+- 不允许使用本地脚本、手工拼图、其他出图路径或替代工具绕开 `$imagegen`
 
 ### 2. 标题系统要求
 
@@ -131,6 +133,7 @@
 - 不跳过人工审阅直接进入第 3 步或第 4 步
 - 不为了构图完整性编造背景内容；背景读取路径固定为 `materials/background-source/`
 - 不把项目图表当作背景素材使用
+- 不绕过 [$imagegen](C:\Users\86175\.codex\skills\.system\imagegen\SKILL.md)
 
 ## 完成后的处理
 

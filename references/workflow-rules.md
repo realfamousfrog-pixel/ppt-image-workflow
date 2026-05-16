@@ -46,6 +46,7 @@
 - 输入来源：`style-pack/reference-pages/`、`materials/background-source/`、`structure/structure.md`、`style-pack/style-guide.md`
 - 输出目标：一张包含封面页、目录页、章节页、重点页、结束页的拼图式视觉方案图
 - 输出落点：`style-pack/visual-board-draft/`
+- 本步固定使用 [$imagegen](C:\Users\86175\.codex\skills\.system\imagegen\SKILL.md)
 - 人工审阅点：视觉方案生成后必须等待通过
 - 不应做的事情：不得直接并入风格包或进入第 4 步
 - 当用户以“进入第2步视觉方案”“开始做视觉方案”“生成视觉方案”等执行型表达触发本步时，默认含义就是正式执行第 2 步并生成视觉方案图，而不是只口头进入阶段
