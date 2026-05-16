@@ -1,0 +1,15 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor temp files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Python cache
+__pycache__/
+*.pyc
