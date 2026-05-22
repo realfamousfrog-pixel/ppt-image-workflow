@@ -55,6 +55,7 @@ skill 会做什么：
 
 - 将 `assets/project-skeleton/ppt-workflow/` 复制进当前项目。
 - 建立固定 workflow 目录、模板槽位和 `workflow-current.md`。
+- 将 skeleton 中 `style-pack/reference-pages/` 下预置的所有参考图一并复制进新项目。
 
 初始化后你会得到这些核心目录：
 
@@ -74,7 +75,7 @@ skill 会做什么：
 
 用户要做什么：
 
-1. 将参考图放入 `ppt-workflow/style-pack/reference-pages/`。
+1. 检查 `ppt-workflow/style-pack/reference-pages/` 中初始化时一并复制进来的默认参考图；若项目需要其他参考页，可替换或追加。
 2. 将项目文字素材放入 `ppt-workflow/materials/project-materials/text/`。
 3. 将项目图表素材放入 `ppt-workflow/materials/project-materials/charts/`。
 4. 将背景图源放入 `ppt-workflow/materials/background-source/`。

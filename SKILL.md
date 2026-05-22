@@ -52,11 +52,13 @@ description: 管理纯图片学术PPT的五阶段 workflow，包括项目内 wor
 - 继续当前项目：`使用 $ppt-image-workflow 继续当前项目`
 - 进入第 2 步并开始生成视觉方案：`使用 $ppt-image-workflow 进入第2步视觉方案`
 - 进入第 4 步：`使用 $ppt-image-workflow 进入第4步，并使用 sub-agent 并行生成`
+- 进入第 5 步某页接手：`使用 $ppt-image-workflow 进入第五步，修第1张图`
 - 只看第 2 步交接模板：`使用 $ppt-image-workflow 给我第2步 prompt`
 - 请求沉淀 prompt：`使用 $ppt-image-workflow 给我沉淀 prompt`
 - 执行当前页沉淀：`使用 $ppt-image-workflow 请基于刚才那段沉淀 prompt 开始正式沉淀`
 
 其中第 4 步是特例：前置条件满足还不够，当前消息还必须显式写出“使用 sub-agent 并行生成”；若缺少这层授权，本 skill 应拦截而不是自行降级执行。
+第 5 步也是特例：`进入第五步，修第X张图` 属于接手型执行，默认只完成接手、读取当前待修图与风格包、写入当前页 `editing` 并等待用户给出具体修改要求，不等于立刻开始第一轮改图。
 
 ## Operation Semantics
 
@@ -85,6 +87,7 @@ description: 管理纯图片学术PPT的五阶段 workflow，包括项目内 wor
 - “请求阶段交接 Prompt”默认允许先给模板，但若当前 workflow 还没到执行条件，必须明确提示这只是预览或备用 prompt。
 - “请求沉淀 Prompt”则不能提前放行；必须先满足第 5 步图面已定和准备采纳。
 - 每次响应都应尽量附上当前最推荐的下一步动作。
+- 当用户显式进入第 5 步某页时，首轮回复必须停在“已接手并等待修改意见”，不得直接声称已经产出 refine 稿。
 
 具体输出口径见 [response-playbook.md](references/response-playbook.md)。
 
